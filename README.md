@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Sudoku Solver</b> — Sudoku generator and solver using recursive backtracking, with a Tkinter GUI (Design and Analysis of Algorithms).
+  <b>Sudoku Solver</b> — Sudoku generator and solver using recursive backtracking, with a Tkinter GUI.
   <br><br>
   <a href="https://adityastyn-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/adityastyn"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/aditya-satyanarayanan"><b>LinkedIn</b></a>
 </p>
@@ -17,7 +17,7 @@
 <!-- body -->
 ## Overview
 
-A Sudoku game and solver built for **Design and Analysis of Algorithms**. Puzzles are generated and solved with **recursive backtracking**, and played through a **Tkinter** GUI.
+A Sudoku game and solver. Puzzles are generated and solved with **recursive backtracking**, and played through a **Tkinter** GUI.
 
 ## The algorithm
 
